@@ -1,4 +1,4 @@
-# AV2 - Desenvolvimento Web III Fatec SJC
+# AV3 - Técnicas de Programação II Fatec SJC
 
 **Requisitos: Node, npm e Typescript** 
 
