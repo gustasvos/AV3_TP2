@@ -2,9 +2,6 @@ import Processo from "../abstracoes/processo";
 import { TipoDocumento } from "../enumeracoes/TipoDocumento";
 import Cliente from "../modelos/cliente";
 import Documento from "../modelos/documento";
-// @ts-ignore
-import isThirteen from "is-thirteen";
-
 export default class CadastroPassaporte extends Processo {
     private cliente: Cliente
     constructor(cliente: Cliente) {
